@@ -50,4 +50,4 @@ eatingcontest/
 
 ## Acknowledgements
 
-Built with assistance from [Claude](https://claude.ai) by Anthropic.
+Built with assistance from OpenCode.
