@@ -2,6 +2,9 @@
 
 Eatingcontest is a browser extension (Firefox and Chrome) that dynamically replaces words on web pages with user-configurable substitutions. Started as a prank in a previous job where we replaced the word "election" with "eating contest".
 
+## Maintenance
+Eatingcontest is currently archived, I am not planning to make any changes to it.
+
 ## How It Works
 
 1. Add word replacement pairs through the extension popup (e.g. "election" -> "eating contest")
